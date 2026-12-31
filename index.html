@@ -8,19 +8,18 @@
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#0a1213" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f5f9f8" media="(prefers-color-scheme: light)">
-<title>Как поддерживать поясницу: упражнения дома</title>
+<title>Зарядка для поясницы: 12 упражнений с видео</title>
 <style>
 :root{
   --bg:#0a1213; --bg2:#0f191a; --card:#121d1e; --card2:#192627; --line:rgba(255,255,255,.085);
   --text:#eef5f3; --muted:#a9bab7; --faint:#7f918e;
   --accent:#5fd0bb; --accent-ink:#06231d; --accent-soft:rgba(95,208,187,.12);
-  --good:#6fd39a; --good-soft:rgba(111,211,154,.13);
-  --mid:#f0c46a; --mid-soft:rgba(240,196,106,.13);
-  --bad:#ff8f7a; --bad-soft:rgba(255,143,122,.13);
-  --sos-bg:#2c1512; --sos-line:rgba(255,143,122,.35); --sos:#ffb4a5;
+  --c1:#5fd0bb; --c1-soft:rgba(95,208,187,.12);
+  --c2:#f0b46a; --c2-soft:rgba(240,180,106,.13);
+  --c3:#a9a4ff; --c3-soft:rgba(169,164,255,.14);
+  --good:#6fd39a; --good-soft:rgba(111,211,154,.14);
   --today-bg:#2a2010; --today:#f3cf86;
-  --ctrl:#5d6f6d;
-  --illu:#f1f7f6;
+  --ctrl:#5d6f6d; --illu:#f1f7f6;
   --radius:22px; --shadow:0 1px 0 rgba(255,255,255,.04) inset, 0 18px 40px -24px rgba(0,0,0,.75);
   --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -30,10 +29,10 @@
     --bg:#f5f9f8; --bg2:#ebf2f0; --card:#ffffff; --card2:#f1f7f6; --line:rgba(10,50,45,.1);
     --text:#122b33; --muted:#4f6466; --faint:#73878a;
     --accent:#0b6b5e; --accent-ink:#ffffff; --accent-soft:rgba(11,107,94,.08);
-    --good:#17784a; --good-soft:rgba(23,120,74,.09);
-    --mid:#8a5a00; --mid-soft:rgba(176,120,10,.11);
-    --bad:#b23a24; --bad-soft:rgba(178,58,36,.09);
-    --sos-bg:#fff0ea; --sos-line:rgba(178,58,36,.22); --sos:#8f2a17;
+    --c1:#0b6b5e; --c1-soft:rgba(11,107,94,.08);
+    --c2:#9a5b00; --c2-soft:rgba(176,110,10,.1);
+    --c3:#5146c8; --c3-soft:rgba(81,70,200,.08);
+    --good:#17784a; --good-soft:rgba(23,120,74,.1);
     --today-bg:#fff5df; --today:#7a4f00;
     --ctrl:#a3b3b1;
     --shadow:0 1px 2px rgba(10,50,45,.05), 0 18px 40px -28px rgba(10,50,45,.35);
@@ -42,10 +41,9 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 var(--sans);-webkit-font-smoothing:antialiased;
-  padding-bottom:env(safe-area-inset-bottom)}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 var(--sans);-webkit-font-smoothing:antialiased;padding-bottom:env(safe-area-inset-bottom)}
 a{color:var(--accent);text-underline-offset:3px}
-.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
 @keyframes fadeInUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
 .rise{animation:fadeInUp .55s ease-out both}
 .rise.d1{animation-delay:.06s}.rise.d2{animation-delay:.12s}.rise.d3{animation-delay:.18s}
@@ -55,83 +53,89 @@ a{color:var(--accent);text-underline-offset:3px}
 .hero{padding:56px 0 30px;background:radial-gradient(1100px 420px at 88% -12%, var(--accent-soft), transparent 70%)}
 .eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--accent)}
 h1{font-family:var(--display);font-size:clamp(40px,8vw,66px);line-height:1.02;letter-spacing:-.03em;margin:14px 0 14px;font-weight:800}
-.lead{font-size:clamp(18px,2.6vw,21px);color:var(--muted);max-width:660px;margin:0}
-.caveat{display:flex;gap:12px;align-items:flex-start;margin:22px 0 0;max-width:660px;background:var(--card);border:1px solid var(--line);
-  border-radius:18px;padding:14px 16px;font-size:16px;color:var(--muted)}
-.caveat svg{flex:0 0 auto;width:22px;height:22px;color:var(--accent);margin-top:1px}
+.lead{font-size:clamp(18px,2.6vw,21px);color:var(--muted);max-width:680px;margin:0}
+.rhythm{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:28px 0 0}
+@media (max-width:820px){.rhythm{grid-template-columns:repeat(2,1fr)}}
+.rt{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:var(--shadow);text-decoration:none;color:var(--text);display:block}
+.rt .k{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:800}
+.rt .v{font-family:var(--display);font-weight:800;font-size:21px;letter-spacing:-.02em;line-height:1.15;margin:6px 0 2px}
+.rt .s{font-size:14px;color:var(--muted);line-height:1.35}
+.rt.b1 .k{color:var(--c1)} .rt.b2 .k{color:var(--c2)} .rt.b3 .k{color:var(--c3)} .rt.b4 .k{color:var(--good)}
 
 /* навигация */
 .nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);
   -webkit-backdrop-filter:saturate(1.6) blur(14px);backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+.nav .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none;align-items:center}
 .nav .wrap::-webkit-scrollbar{display:none}
 .chip{flex:0 0 auto;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;
   border:1px solid var(--line);background:var(--card);color:var(--text);text-decoration:none;font-weight:600;font-size:15px}
 .chip:hover{border-color:color-mix(in srgb,var(--accent) 55%,transparent)}
-.chip.sos{color:var(--sos);border-color:var(--sos-line);background:var(--sos-bg)}
+.chip.today{background:var(--good-soft);color:var(--good);border-color:transparent;font-weight:800;gap:8px}
+.chip.today svg{width:16px;height:16px}
 
 section{padding:46px 0 6px;scroll-margin-top:70px}
 h2{font-family:var(--display);font-size:clamp(28px,4.6vw,38px);letter-spacing:-.025em;line-height:1.1;margin:0 0 10px;font-weight:800}
-h3{letter-spacing:-.01em}
-.sub{color:var(--muted);margin:0 0 22px;max-width:680px}
-.kicker{font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--accent);margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 22px;max-width:700px}
+.blk-head{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:8px 16px;margin:0 0 18px}
+.blk-head .sub{margin:0}
+.freq{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:14px;border-radius:999px;padding:7px 14px}
+.b1 .freq{background:var(--c1-soft);color:var(--c1)} .b2 .freq{background:var(--c2-soft);color:var(--c2)} .b3 .freq{background:var(--c3-soft);color:var(--c3)}
 
-/* помощь */
-.help{display:grid;grid-template-columns:1.25fr 1fr;gap:14px}
-@media (max-width:780px){.help{grid-template-columns:1fr}}
-.hcard{border-radius:var(--radius);padding:20px;border:1px solid var(--line);background:var(--card);box-shadow:var(--shadow)}
-.hcard h3{margin:0 0 10px;font-size:19px;display:flex;align-items:center;gap:10px}
-.hcard h3 .ic{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;flex:0 0 auto}
-.hcard h3 .ic svg{width:19px;height:19px}
-.hcard ul{margin:0;padding:0 0 0 20px}
-.hcard li{margin:0 0 6px}
-.hcard li:last-child{margin-bottom:0}
-.hcard p{margin:10px 0 0;font-size:15.5px}
-.hcard.sos{grid-row:span 2;background:var(--sos-bg);border-color:var(--sos-line)}
-.hcard.sos h3{color:var(--sos)}
-.hcard.sos .ic{background:var(--bad);color:#fff}
-.hcard.today .ic{background:var(--mid-soft);color:var(--mid)}
-.hcard.doc .ic{background:var(--accent-soft);color:var(--accent)}
-.hcard.sos p{color:var(--sos);font-weight:650}
-.hcard .small{color:var(--muted);font-weight:500}
+/* правила */
+.rules{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:720px){.rules{grid-template-columns:1fr}}
+.rules li{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px 16px 56px;position:relative;font-size:16px;color:var(--muted)}
+.rules li b{color:var(--text);display:block;font-size:17px;margin-bottom:2px}
+.rules li svg{position:absolute;left:18px;top:18px;width:22px;height:22px;color:var(--accent)}
 
-/* шаги */
-.steps{list-style:none;margin:0;padding:0;counter-reset:s;display:grid;gap:12px}
-.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 18px 18px 66px;position:relative}
-.steps li::before{content:counter(s);position:absolute;left:18px;top:16px;width:32px;height:32px;border-radius:10px;
-  background:var(--accent-soft);color:var(--accent);font:800 17px/32px var(--display);text-align:center}
-.steps h3{margin:0 0 4px;font-size:18px}
-.steps p{margin:0;color:var(--muted)}
+/* упражнения */
+.ex-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:780px){.ex-grid{grid-template-columns:1fr}}
+.ex{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);position:relative;display:flex;flex-direction:column;transition:border-color .25s}
+.ex.is-done{border-color:color-mix(in srgb,var(--good) 55%,transparent)}
+.vid{position:relative;display:block;aspect-ratio:16/9;border-radius:var(--radius) var(--radius) 0 0;overflow:hidden;background:#0c1415;color:#fff;text-decoration:none;cursor:pointer}
+.vid img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.vid.schema{background:var(--illu)}
+.vid.schema img{object-fit:contain;padding:6% 4%}
+.vid:hover img{transform:scale(1.03)}
+.vid .play{position:absolute;left:50%;top:50%;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;background:rgba(10,18,19,.62);
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);display:grid;place-items:center;box-shadow:0 8px 24px -8px rgba(0,0,0,.6);border:1.5px solid rgba(255,255,255,.55)}
+.vid .play svg{width:26px;height:26px;margin-left:4px}
+.vid .who{position:absolute;left:12px;bottom:12px;font-size:12.5px;font-weight:700;background:rgba(10,18,19,.7);padding:5px 10px;border-radius:999px;
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.vid:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.ex-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:12px;flex:1}
+.ex-head{display:flex;align-items:baseline;gap:10px}
+.ex-head h3{margin:0;font-size:21px;letter-spacing:-.015em;line-height:1.2}
+.no{font-family:var(--display);font-weight:800;font-size:18px}
+.b1 .no{color:var(--c1)} .b2 .no{color:var(--c2)} .b3 .no{color:var(--c3)}
+.dose{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.dose div{background:var(--card2);border-radius:14px;padding:9px 12px;font-size:15px;line-height:1.3}
+.dose small{display:block;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:800;color:var(--faint);margin-bottom:2px}
+.dose b{font-weight:700}
+.ex ol{margin:0;padding:0 0 0 22px}
+.ex li{margin:0 0 6px;font-size:16px}
+.ex li:last-child{margin-bottom:0}
+.b1 .ex li::marker{color:var(--c1);font-weight:800} .b2 .ex li::marker{color:var(--c2);font-weight:800} .b3 .ex li::marker{color:var(--c3);font-weight:800}
+.tip{margin:0;font-size:15px;color:var(--muted);background:var(--accent-soft);border-radius:14px;padding:10px 12px}
+.ex-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-top:4px}
+.alt{font-size:14.5px;font-weight:650;color:var(--accent);text-decoration:none;display:inline-block;padding:8px 0;line-height:1.3}
+.alt::after{content:" ↗";white-space:pre}
+.alt:hover{text-decoration:underline}
+.done{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 16px;border-radius:14px;border:1.5px solid var(--line);
+  background:var(--card2);color:var(--text);font:700 15px var(--sans);cursor:pointer;-webkit-tap-highlight-color:transparent;margin-left:auto}
+.done .bx{width:22px;height:22px;border-radius:7px;border:2px solid var(--faint);display:grid;place-items:center;flex:0 0 auto}
+.done .bx::after{content:"";width:6px;height:11px;border:solid transparent;border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.done[aria-pressed="true"]{background:var(--good-soft);border-color:transparent;color:var(--good)}
+.done[aria-pressed="true"] .bx{background:var(--good);border-color:var(--good)}
+.done[aria-pressed="true"] .bx::after{border-color:var(--bg)}
+.done:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 
-/* что работает */
-.evidence{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
-.evidence table{width:100%;border-collapse:collapse}
-.evidence th,.evidence td{text-align:left;padding:14px 18px;vertical-align:top;border-top:1px solid var(--line)}
-.evidence thead th{border-top:0;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);font-weight:700;background:var(--card2)}
-.evidence td:first-child{font-weight:700;width:30%}
-.evidence td:nth-child(2){color:var(--muted)}
-.evidence td:last-child{width:1%;white-space:nowrap}
-.pill{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:700;border-radius:999px;padding:5px 11px 5px 8px}
-.pill svg{width:15px;height:15px;flex:0 0 auto}
-.pill.good{background:var(--good-soft);color:var(--good)}
-.pill.mid{background:var(--mid-soft);color:var(--mid)}
-.pill.bad{background:var(--bad-soft);color:var(--bad)}
-@media (max-width:640px){
-  .evidence thead{display:none}
-  .evidence table,.evidence tbody,.evidence tr,.evidence td{display:block;width:auto !important}
-  .evidence tr{padding:14px 16px;border-top:1px solid var(--line)}
-  .evidence tbody tr:first-child{border-top:0}
-  .evidence td{border:0;padding:0}
-  .evidence td:first-child{font-size:17px;margin-bottom:2px}
-  .evidence td:last-child{margin-top:8px}
-}
-.stat-note{margin:14px 0 0;color:var(--muted);font-size:15.5px}
-
-.phases{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
-@media (max-width:780px){.phases{grid-template-columns:1fr}}
-.phase{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
-.phase .when{font-family:var(--display);font-weight:800;font-size:22px;letter-spacing:-.02em;color:var(--accent);margin:0 0 6px}
-.phase p{margin:0;color:var(--muted);font-size:16px}
+/* стикер */
+.sticker{position:absolute;top:-12px;right:-10px;width:100px;height:100px;border-radius:26px;border:4px solid #fff;object-fit:cover;transform:rotate(7deg);
+  box-shadow:0 10px 26px -10px rgba(0,0,0,.55);background:#cfc6b8;z-index:3}
+@media (max-width:520px){.sticker{width:82px;height:82px;border-radius:22px;right:-6px}}
 
 /* ходьба */
 .walk{display:grid;grid-template-columns:1fr 1fr;gap:14px}
@@ -139,61 +143,28 @@ h3{letter-spacing:-.01em}
 .wtile{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
 .wtile .num{font-family:var(--display);font-weight:800;font-size:clamp(44px,8vw,58px);letter-spacing:-.035em;line-height:1}
 .wtile .num small{font-size:.42em;font-weight:700;letter-spacing:-.01em;margin-left:6px;color:var(--muted)}
-.wtile .who{margin:8px 0 14px;color:var(--muted);font-size:16px}
+.wtile .w{margin:8px 0 14px;color:var(--muted);font-size:16px}
 .bar{height:12px;border-radius:999px;background:var(--card2);overflow:hidden}
 .bar i{display:block;height:100%;border-radius:999px 4px 4px 999px;transform-origin:left center;animation:grow 1s cubic-bezier(.22,1,.36,1) .25s both}
-.wtile.ctrl .bar i{animation-delay:.4s}
+.wtile.main .bar i{background:var(--accent)}
+.wtile.ctrl .bar i{background:var(--ctrl);animation-delay:.4s}
 @keyframes grow{from{transform:scaleX(.06)}to{transform:scaleX(1)}}
 @media (prefers-reduced-motion: reduce){.bar i{animation:none;transform:none}}
-.wtile.main .bar i{background:var(--accent)}
-.wtile.ctrl .bar i{background:var(--ctrl)}
 .goal{margin:14px 0 0;background:var(--accent-soft);border-radius:18px;padding:16px 18px}
 .goal b{color:var(--accent)}
 
-/* упражнения */
-.group-title{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px 14px;margin:26px 0 12px}
-.group-title h3{margin:0;font-size:21px}
-.group-title span{color:var(--muted);font-size:15.5px}
-.ex-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-@media (max-width:780px){.ex-grid{grid-template-columns:1fr}}
-.ex{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 16px 18px;box-shadow:var(--shadow);position:relative}
-.ex-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin:2px 2px 12px}
-.ex-head h4{margin:0;font-size:20px;letter-spacing:-.01em;display:flex;gap:10px;align-items:baseline}
-.ex-head h4 .no{font-family:var(--display);font-weight:800;color:var(--accent);font-size:18px}
-.reps{flex:0 0 auto;font-size:14px;font-weight:800;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:5px 12px;white-space:nowrap}
-.illu{display:block;width:100%;height:auto;aspect-ratio:1568/496;border-radius:16px;background:var(--illu)}
-.ex ol{margin:14px 0 0;padding:0 0 0 22px}
-.ex li{margin:0 0 6px;font-size:16px}
-.ex li::marker{color:var(--accent);font-weight:800}
-
-/* стикер */
-.ex.has-sticker .ex-head{padding-right:96px}
-.sticker{position:absolute;top:-10px;right:-10px;width:104px;height:104px;border-radius:28px;border:4px solid #fff;object-fit:cover;transform:rotate(-7deg);
-  box-shadow:0 10px 26px -10px rgba(0,0,0,.55);background:#cfc6b8;z-index:2}
-@media (max-width:520px){.sticker{width:84px;height:84px;border-radius:22px;top:-10px;right:-6px}.ex.has-sticker .ex-head{padding-right:78px}}
-
-/* шкала боли */
-.scale{margin:22px 0 0;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
-.scale h3{margin:0 0 12px;font-size:18px}
-.scale-bar{display:grid;grid-template-columns:4fr 2fr 5fr;gap:4px}
-.seg{border-radius:12px;padding:10px 12px;font-size:14.5px;line-height:1.3}
-.seg b{display:block;font-size:16px}
-.seg.good{background:var(--good-soft);color:var(--good)}
-.seg.mid{background:var(--mid-soft);color:var(--mid)}
-.seg.bad{background:var(--bad-soft);color:var(--bad)}
-.scale p{margin:12px 0 0;color:var(--muted);font-size:16px}
-@media (max-width:520px){.scale-bar{grid-template-columns:1fr}}
-
 /* план недели */
 .week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
-@media (max-width:860px){.week{grid-template-columns:1fr}}
+@media (max-width:900px){.week{grid-template-columns:1fr}}
 .day{position:relative;display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:18px;
-  padding:14px 12px 12px;cursor:pointer;min-height:168px;-webkit-tap-highlight-color:transparent;transition:border-color .2s, background-color .2s}
+  padding:14px 12px 12px;cursor:pointer;min-height:176px;-webkit-tap-highlight-color:transparent;transition:border-color .2s, background-color .2s}
 .day:hover{border-color:color-mix(in srgb,var(--accent) 45%,transparent)}
 .day .dn{font-family:var(--display);font-weight:800;font-size:20px;letter-spacing:-.02em}
-.day .what{font-size:14.5px;color:var(--muted);line-height:1.35;flex:1}
-.day .kind{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
-.day.rest .kind{color:var(--faint)}
+.day .txt{display:flex;flex-direction:column;gap:6px;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:4px}
+.tag{font-size:11.5px;font-weight:800;letter-spacing:.03em;border-radius:999px;padding:3px 8px;white-space:nowrap}
+.tag.t1{background:var(--c1-soft);color:var(--c1)} .tag.t2{background:var(--c2-soft);color:var(--c2)} .tag.t3{background:var(--c3-soft);color:var(--c3)} .tag.t4{background:var(--good-soft);color:var(--good)}
+.day .what{font-size:14px;color:var(--muted);line-height:1.35}
 .day input{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px}
 .day .box{width:40px;height:40px;border-radius:12px;border:2px solid var(--line);background:var(--card2);display:grid;place-items:center;align-self:flex-start}
 .day .box::after{content:"";width:10px;height:18px;border:solid transparent;border-width:0 4px 4px 0;transform:rotate(45deg) translate(-2px,-2px)}
@@ -204,24 +175,40 @@ h3{letter-spacing:-.01em}
 .day.is-today{border-color:color-mix(in srgb,var(--today) 60%,transparent);background:var(--today-bg)}
 .day .tbadge{display:none;position:absolute;top:12px;right:12px;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--today)}
 .day.is-today .tbadge{display:block}
-@media (max-width:860px){
+@media (max-width:900px){
   .day{flex-direction:row;align-items:center;min-height:72px;padding:12px 14px;gap:14px}
   .day .dn{width:40px;flex:0 0 auto;font-size:18px}
-  .day .txt{flex:1}
-  .day .box{order:3;align-self:center}
+  .day .box{align-self:center}
   .day .tbadge{top:-10px;right:auto;left:66px;padding:2px 9px;border-radius:999px;background:var(--today);color:var(--bg);font-size:11px;line-height:1.3}
 }
-.day .txt{display:flex;flex-direction:column;gap:4px;flex:1}
 .week-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-top:10px}
 .progress{color:var(--muted);font-size:15.5px;font-weight:600}
 .linkbtn{background:none;border:0;color:var(--muted);font:600 15px var(--sans);min-height:44px;padding:0 6px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .linkbtn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:8px}
 
+/* шаги прогресса */
+.steps{list-style:none;margin:18px 0 0;padding:0;counter-reset:s;display:grid;gap:12px}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 18px 18px 66px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:18px;top:16px;width:32px;height:32px;border-radius:10px;
+  background:var(--accent-soft);color:var(--accent);font:800 17px/32px var(--display);text-align:center}
+.steps h3{margin:0 0 4px;font-size:18px}
+.steps p{margin:0;color:var(--muted)}
+
+/* наука */
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media (max-width:720px){.facts{grid-template-columns:1fr}}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.fact .big{font-family:var(--display);font-weight:800;font-size:40px;letter-spacing:-.03em;line-height:1;color:var(--accent)}
+.fact p{margin:10px 0 0;color:var(--muted);font-size:16px}
+.fact p b{color:var(--text)}
+.fact a{font-size:14.5px;font-weight:650;text-decoration:none;display:inline-block;margin-top:10px}
+.fact a::after{content:" ↗"}
+
 .more{display:flex;flex-wrap:wrap;gap:6px 18px;margin:16px 0 0;font-size:14.5px}
 .more a{color:var(--accent);font-weight:650;text-decoration:none;display:inline-block;padding:7px 0;line-height:1.35}
 .more a::after{content:" ↗";white-space:pre}
 .more a:hover{text-decoration:underline}
-.chip:focus-visible,.more a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.chip:focus-visible,.more a:focus-visible,.alt:focus-visible,.rt:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 
 footer{margin:52px 0 0;padding:26px 0 48px;border-top:1px solid var(--line);color:var(--faint);font-size:14px}
 footer p{margin:0 0 6px}
@@ -232,152 +219,318 @@ footer a{color:var(--faint)}
 
 <header class="hero">
   <div class="wrap">
-    <div class="eyebrow rise">Памятка для взрослых · поясница</div>
-    <h1 class="rise d1">Как поддерживать поясницу</h1>
-    <p class="lead rise d2">Для профилактики и при знакомой боли внизу спины: что делать, если болит, четыре упражнения дома, план первой недели и что говорят исследования.</p>
-    <div class="caveat rise d3">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
-      <span>После операции, при травме или болезни позвоночника согласуйте упражнения с врачом.</span>
+    <div class="eyebrow rise">ЛФК дома · поясница</div>
+    <h1 class="rise d1">Зарядка для поясницы</h1>
+    <p class="lead rise d2">12 упражнений из программ физиотерапевтов NHS: разминка, сила и растяжка. К каждому — видео, которое открывается прямо здесь, и пошаговое описание.</p>
+    <div class="rhythm rise d3">
+      <a class="rt b1" href="#razminka"><div class="k">Разминка</div><div class="v">Каждый день</div><div class="s">4 упражнения на подвижность</div></a>
+      <a class="rt b2" href="#sila"><div class="k">Сила</div><div class="v">2 раза в неделю</div><div class="s">мостик, стул, равновесие, стена</div></a>
+      <a class="rt b3" href="#rastyazhka"><div class="k">Растяжка</div><div class="v">После зарядки</div><div class="s">до лёгкого натяжения</div></a>
+      <a class="rt b4" href="#hodba"><div class="k">Ходьба</div><div class="v">5 раз в неделю</div><div class="s">цель — по 30 минут</div></a>
     </div>
   </div>
 </header>
 
 <nav class="nav" aria-label="Разделы">
   <div class="wrap">
-    <a class="chip sos" href="#pomosh">Когда к врачу</a>
-    <a class="chip" href="#bolit">Если болит</a>
-    <a class="chip" href="#rabotaet">Что работает</a>
+    <span class="chip today" id="todayChip" aria-live="polite"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="todayCount">Сегодня: 0 из 12</span></span>
+    <a class="chip" href="#kak">Как заниматься</a>
+    <a class="chip" href="#razminka">Разминка</a>
+    <a class="chip" href="#sila">Сила</a>
+    <a class="chip" href="#rastyazhka">Растяжка</a>
     <a class="chip" href="#hodba">Ходьба</a>
-    <a class="chip" href="#uprazhneniya">Упражнения</a>
     <a class="chip" href="#plan">План недели</a>
+    <a class="chip" href="#pochemu">Почему это работает</a>
   </div>
 </nav>
 
 <main class="wrap">
 
-<section id="pomosh" class="rise d2" aria-labelledby="h-pomosh">
-  <h2 id="h-pomosh">Когда нужна помощь</h2>
-  <p class="sub">При этих признаках отложите упражнения.</p>
-  <div class="help">
-    <div class="hcard sos">
-      <h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg></span>Скорая сразу</h3>
-      <div class="small">если вместе с болью в спине:</div>
-      <ul>
-        <li>онемение в промежности или вокруг заднего прохода;</li>
-        <li>трудности с мочеиспусканием, потеря контроля над мочой или стулом;</li>
-        <li>боль, покалывание, слабость или онемение в&nbsp;<b>обеих</b> ногах;</li>
-        <li>боль в груди;</li>
-        <li>боль началась после серьёзной травмы, например аварии.</li>
-      </ul>
-      <p>Не садитесь за руль сами: попросите кого-то отвезти вас или вызовите скорую.</p>
-    </div>
-    <div class="hcard today">
-      <h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>Обратиться сегодня</h3>
-      <ul>
-        <li>боль внезапная и сильная или быстро нарастает;</li>
-        <li>жар, озноб или общее недомогание.</li>
-      </ul>
-    </div>
-    <div class="hcard doc">
-      <h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span>Записаться к врачу</h3>
-      <ul>
-        <li>боль мешает повседневным делам;</li>
-        <li>не проходит после отдыха или сильнее ночью;</li>
-        <li>вес уходит без причины;</li>
-        <li>с начала боли стало трудно ходить или держать равновесие;</li>
-        <li>домашние меры не помогают несколько недель.</li>
-      </ul>
-      <p class="small">При этих признаках ждать 6 недель не нужно.</p>
-    </div>
-  </div>
+<section id="kak" class="rise d2" aria-labelledby="h-kak">
+  <h2 id="h-kak">Как заниматься</h2>
+  <p class="sub">Видео на английском, но звук не нужен: всё видно по движению. Отмечайте упражнения кнопкой «Сделано» — счётчик вверху обнулится завтра.</p>
+  <ul class="rules">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><b>Плавно и без рывков</b>Дышите свободно, не задерживайте дыхание.</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg><b>От старта к цели</b>Начните с малого и прибавляйте по 1–2 повтора каждые несколько дней.</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><b>Проверка утром</b>Лёгкая мышечная усталость нормальна, но наутро спина не должна чувствоваться хуже.</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg><b>Неудобно — пропустите</b>Если упражнение вызывает новую боль, уберите его и продолжайте с остальными.</li>
+  </ul>
   <div class="more">
-    <a href="https://www.nhs.uk/conditions/back-pain/" target="_blank" rel="noopener">NHS: боль в спине, когда к врачу</a>
-    <a href="https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/back-problems/" target="_blank" rel="noopener">NHS inform: проблемы со спиной</a>
+    <a href="https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-back-pain/" target="_blank" rel="noopener">NHS inform: сколько и как часто</a>
   </div>
 </section>
 
-<section id="bolit" aria-labelledby="h-bolit">
-  <h2 id="h-bolit">Если сейчас болит</h2>
-  <p class="sub">Весь комплекс в разгар боли делать необязательно.</p>
-  <ol class="steps">
-    <li>
-      <h3>Двигайтесь понемногу</h3>
-      <p>Пройдитесь несколько минут по комнате. Чередуйте короткий отдых и обычные дела по силам. Долго лежать в постели не стоит.</p>
-    </li>
-    <li>
-      <h3>При спазме попробуйте тепло</h3>
-      <p>Тёплая, а не горячая грелка, завёрнутая в полотенце, помогает при скованности и мышечном спазме. Не кладите её прямо на кожу и на места, где кожа онемела или плохо чувствует тепло.</p>
-    </li>
-    <li>
-      <h3>Боль стихла или её сейчас нет</h3>
-      <p>Начните с прогулки и одного удобного движения из <a href="#uprazhneniya">упражнений ниже</a>, потом переходите к <a href="#plan">плану недели</a>.</p>
-    </li>
-  </ol>
-  <div class="more">
-    <a href="https://www.nhs.uk/conditions/back-pain/" target="_blank" rel="noopener">NHS: что делать дома</a>
-    <a href="https://www.newcastle-hospitals.nhs.uk/services/newcastle-occupational-health-service/information-for-staff/physiotherapy/self-help-leaflets/back-problems/" target="_blank" rel="noopener">Newcastle NHS: тепло и холод</a>
+<section id="razminka" class="b1" aria-labelledby="h-razm">
+  <div class="blk-head">
+    <div><h2 id="h-razm">Разминка</h2><p class="sub">Возвращает подвижность пояснице. Можно делать утром или короткими перерывами в течение дня.</p></div>
+    <span class="freq">каждый день</span>
+  </div>
+  <div class="ex-grid">
+
+    <article class="ex" data-ex="1">
+      <a class="vid" href="https://www.youtube.com/watch?v=Sq_K3uoOook" data-yt="Sq_K3uoOook" target="_blank" rel="noopener" aria-label="Смотреть видео: повороты коленей">
+        <img src="img/video/povoroty-koleney.jpg" width="800" height="450" alt="Женщина лежит на спине с согнутыми коленями" loading="lazy" decoding="async">
+        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="who">NHS Ayrshire &amp; Arran</span>
+      </a>
+      <div class="ex-body">
+        <div class="ex-head"><span class="no">01</span><h3>Повороты коленей</h3></div>
+        <div class="dose"><div><small>Старт</small><b>3 раза</b> в каждую сторону</div><div><small>Цель</small><b>60 секунд</b> подряд</div></div>
+        <ol>
+          <li>Лягте на спину, колени согнуты, стопы на полу, руки на груди.</li>
+          <li>Медленно опустите колени в одну сторону и задержитесь на пару секунд.</li>
+          <li>Верните колени вверх и опустите в другую сторону. Слегка напрягайте живот, чтобы движение было плавным.</li>
+        </ol>
+        <div class="ex-foot"><a class="alt" href="https://www.youtube.com/watch?v=QxsmVexWs_4" target="_blank" rel="noopener">Ещё видео: NHS inform</a><button class="done" type="button" aria-pressed="false"><span class="bx" aria-hidden="true"></span>Сделано</button></div>
+      </div>
+    </article>
+
+    <article class="ex" data-ex="2">
+      <a class="vid" href="https://www.youtube.com/watch?v=R9UyexU3s3U" data-yt="R9UyexU3s3U" target="_blank" rel="noopener" aria-label="Смотреть видео: наклоны таза">
+        <img src="img/video/naklony-taza.jpg" width="800" height="450" alt="Женщина лежит на спине, колени согнуты, руки на груди" loading="lazy" decoding="async">
+        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="who">NHS Ayrshire &amp; Arran</span>
+      </a>
+      <div class="ex-body">
+        <div class="ex-head"><span class="no">02</span><h3>Наклоны таза</h3></div>
+        <div class="dose"><div><small>Старт</small><b>5 раз</b></div><div><small>Цель</small><b>10 раз</b></div></div>
+        <ol>
+          <li>Лягте на спину, колени согнуты, стопы на полу.</li>
+          <li>На выдохе прижмите поясницу к полу, наклонив таз. Задержитесь на 2 секунды.</li>
+          <li>Наклоните таз в обратную сторону, чтобы под поясницей появился небольшой просвет. Расслабьтесь и повторите.</li>
+        </ol>
+        <div class="ex-foot"><a class="alt" href="https://www.youtube.com/watch?v=xbyk3ebdwRI" target="_blank" rel="noopener">Ещё видео: NHS inform</a><button class="done" type="button" aria-pressed="false"><span class="bx" aria-hidden="true"></span>Сделано</button></div>
+      </div>
+    </article>
+
+    <article class="ex" data-ex="3">
+      <a class="vid" href="https://www.youtube.com/watch?v=LQ76gxJAZlE" data-yt="LQ76gxJAZlE" target="_blank" rel="noopener" aria-label="Смотреть видео: колено к груди">
+        <img src="img/video/koleno-k-grudi.jpg" width="800" height="450" alt="Мужчина лёжа на спине подтягивает колено к груди руками" loading="lazy" decoding="async">
+        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="who">Oxford University Hospitals</span>
+      </a>
+      <div class="ex-body">
+        <div class="ex-head"><span class="no">03</span><h3>Колено к груди</h3></div>
+        <div class="dose"><div><small>Старт</small><b>3 раза</b> на ногу</div><div><small>Цель</small><b>2 × 8</b> на ногу</div></div>
+        <ol>
+          <li>Лягте на спину, согните ноги, стопы на полу.</li>
+          <li>Подтяните одно колено к груди, мягко придерживая его руками. Вторая стопа остаётся на полу.</li>
+          <li>Задержитесь на пару секунд, медленно верните ногу и смените сторону.</li>
+        </ol>
+        <div class="ex-foot"><a class="alt" href="https://www.youtube.com/watch?v=I6sP_tzzb_4" target="_blank" rel="noopener">Ещё видео: NHS inform</a><button class="done" type="button" aria-pressed="false"><span class="bx" aria-hidden="true"></span>Сделано</button></div>
+      </div>
+    </article>
+
+    <article class="ex" data-ex="4">
+      <img class="sticker" src="img/kotik-potyagushki.jpg" width="100" height="100" alt="Милый полосатый котик сладко потягивается на скамейке" decoding="async">
+      <a class="vid schema" href="https://www.youtube.com/watch?v=H3UhkEFPx4Y" data-yt="H3UhkEFPx4Y" target="_blank" rel="noopener" aria-label="Смотреть видео: кошка">
+        <img src="img/koshka.png" width="1568" height="496" alt="Схема: человек на четвереньках с ровной спиной, затем округляет спину вверх" loading="lazy" decoding="async">
+        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="who">NHS inform</span>
+      </a>
+      <div class="ex-body">
+        <div class="ex-head"><span class="no">04</span><h3>Кошка</h3></div>
+        <div class="dose"><div><small>Старт</small><b>3 раза</b></div><div><small>Цель</small><b>2 × 8</b></div></div>
+        <ol>
+          <li>Встаньте на четвереньки: колени чуть врозь, ладони под плечами, спина ровная.</li>
+          <li>Мягко выгните спину вверх и опустите подбородок к груди.</li>
+          <li>Медленно опустите грудь к полу и чуть поднимите голову. Задержитесь и вернитесь в исходное положение.</li>
+        </ol>
+        <div class="ex-foot"><a class="alt" href="https://www.southtees.nhs.uk/services/back-pain/backtracks/kneeling-exercises/" target="_blank" rel="noopener">Ещё видео: South Tees NHS</a><button class="done" type="button" aria-pressed="false"><span class="bx" aria-hidden="true"></span>Сделано</button></div>
+      </div>
+    </article>
+
   </div>
 </section>
 
-<section id="rabotaet" aria-labelledby="h-rabotaet">
-  <h2 id="h-rabotaet">Что действительно работает</h2>
-  <p class="sub">Обзор Cochrane 2025 года свёл 644 исследования с участием 97&nbsp;183 взрослых. Речь о боли в пояснице без выявленной конкретной причины: перелома, инфекции, защемления нерва.</p>
-  <div class="evidence">
-    <table>
-      <thead><tr><th scope="col">Метод</th><th scope="col">Что известно</th><th scope="col">Итог</th></tr></thead>
-      <tbody>
-        <tr><td>Регулярная ходьба</td><td>Реже повторные обострения у тех, кто уже восстановился (исследование WalkBack)</td><td><span class="pill good"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Работает</span></td></tr>
-        <tr><td>Упражнения</td><td>Уменьшают хроническую боль и немного облегчают повседневные дела</td><td><span class="pill good"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Работает</span></td></tr>
-        <tr><td>Посильная активность</td><td>При острой боли немного лучше постельного режима: меньше боль, легче двигаться</td><td><span class="pill good"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Работает</span></td></tr>
-        <tr><td>Комплексная реабилитация</td><td>Физиотерапия вместе с психологической помощью и адаптацией работы. Помогает при затяжной и хронической боли</td><td><span class="pill good"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Работает</span></td></tr>
-        <tr><td>Психотерапия</td><td>Может немного снизить хроническую боль, на повседневные дела почти не влияет</td><td><span class="pill mid"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>С оговорками</span></td></tr>
-        <tr><td>Иглоукалывание</td><td>Cochrane отмечает возможную пользу при хронической боли, британские рекомендации NICE его не советуют</td><td><span class="pill mid"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>С оговорками</span></td></tr>
-        <tr><td>Массаж</td><td>NICE допускает его только вместе с упражнениями</td><td><span class="pill mid"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>С оговорками</span></td></tr>
-        <tr><td>Вытяжение позвоночника</td><td>Боль, вероятно, не уменьшает. NICE не рекомендует</td><td><span class="pill bad"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>Не помогает</span></td></tr>
-        <tr><td>Долгий постельный режим</td><td>NHS советует не лежать в постели подолгу</td><td><span class="pill bad"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>Не помогает</span></td></tr>
-      </tbody>
-    </table>
+<section id="sila" class="b2" aria-labelledby="h-sila">
+  <div class="blk-head">
+    <div><h2 id="h-sila">Сила</h2><p class="sub">Укрепляет ягодицы, ноги и мышцы корпуса, которые держат поясницу.</p></div>
+    <span class="freq">2 раза в неделю</span>
   </div>
+  <div class="ex-grid">
 
-  <div class="phases">
-    <div class="phase">
-      <p class="when">До 6 недель</p>
-      <p>Главное — оставаться активным. Посильные дела обычно немного лучше облегчают боль, чем постельный режим.</p>
-    </div>
-    <div class="phase">
-      <p class="when">6–12 недель</p>
-      <p>Если боль затянулась, обсудите с врачом реабилитацию: упражнения вместе с адаптацией рабочих нагрузок и помощью при страхе движения или стрессе.</p>
-    </div>
-    <div class="phase">
-      <p class="when">Дольше 12 недель</p>
-      <p>Регулярные упражнения и комплексная реабилитация обычно уменьшают боль и облегчают дела. Выбирайте занятия, которые сможете продолжать.</p>
-    </div>
+    <article class="ex" data-ex="5">
+      <a class="vid" href="https://www.youtube.com/watch?v=EZwYSk1F8cU" data-yt="EZwYSk1F8cU" target="_blank" rel="noopener" aria-label="Смотреть видео: ягодичный мостик">
+        <img src="img/video/mostik.jpg" width="800" height="450" alt="Женщина лёжа на спине поднимает таз в ягодичный мостик" loading="lazy" decoding="async">
+        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="who">NHS Ayrshire &amp; Arran</span>
+      </a>
+      <div class="ex-body">
+        <div class="ex-head"><span class="no">05</span><h3>Ягодичный мостик</h3></div>
+        <div class="dose"><div><small>Старт</small><b>5 раз</b></div><div><small>Цель</small><b>3 × 15</b></div></div>
+        <ol>
+          <li>Лягте на спину, колени согнуты, стопы на полу, руки вдоль тела.</li>
+          <li>Наклоните таз, прижав поясницу к полу.</li>
+          <li>Оттолкнитесь пятками и поднимите таз. Задержитесь на несколько секунд и медленно опуститесь.</li>
+        </ol>
+        <p class="tip">Когда 3 × 15 даются легко, попробуйте мостик с одной выпрямленной ногой — <a href="https://www.youtube.com/watch?v=tF7hO63AcKQ" target="_blank" rel="noopener">видео, уровень 2</a>.</p>
+        <div class="ex-foot"><a class="alt" href="https://www.youtube.com/watch?v=NhisKl88VOA" target="_blank" rel="noopener">Ещё видео: Оксфорд, уровень 1</a><button class="done" type="button" aria-pressed="false"><span class="bx" aria-hidden="true"></span>Сделано</button></div>
+      </div>
+    </article>
+
+    <article class="ex" data-ex="6">
+      <a class="vid" href="https://www.youtube.com/watch?v=hlRQEybx5_Y" data-yt="hlRQEybx5_Y" target="_blank" rel="noopener" aria-label="Смотреть видео: вставание со стула">
+        <img src="img/video/vstavanie-so-stula.jpg" width="800" height="450" alt="Женщина встаёт со стула, руки скрещены на груди" loading="lazy" decoding="async">
+        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="who">NHS Ayrshire &amp; Arran</span>
+      </a>
+      <div class="ex-body">
+        <div class="ex-head"><span class="no">06</span><h3>Вставание со стула</h3></div>
+        <div class="dose"><div><small>Старт</small><b>5 раз</b></div><div><small>Цель</small><b>3 × 15</b></div></div>
+        <ol>
+          <li>Сядьте на край устойчивого стула без колёс. Стопы на полу на ширине таза, руки скрещены на груди.</li>
+          <li>Наклонитесь вперёд и встаньте во весь рост, сжимая ягодицы.</li>
+          <li>Плавно сядьте. Чем медленнее, тем лучше. Если тяжело, помогайте себе руками.</li>
+        </ol>
+        <div class="ex-foot"><a class="alt" href="https://www.nhs.uk/live-well/exercise/strength-exercises/" target="_blank" rel="noopener">Фото по шагам: NHS</a><button class="done" type="button" aria-pressed="false"><span class="bx" aria-hidden="true"></span>Сделано</button></div>
+      </div>
+    </article>
+
+    <article class="ex" data-ex="7">
+      <a class="vid" href="https://www.youtube.com/watch?v=KrCeQSpjA_4" data-yt="KrCeQSpjA_4" target="_blank" rel="noopener" aria-label="Смотреть видео: стойка на одной ноге">
+        <img src="img/video/stoyka-na-odnoy-noge.jpg" width="800" height="450" alt="Женщина стоит на одной ноге рядом со стулом, другое колено поднято" loading="lazy" decoding="async">
+        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="who">NHS Ayrshire &amp; Arran</span>
+      </a>
+      <div class="ex-body">
+        <div class="ex-head"><span class="no">07</span><h3>Стойка на одной ноге</h3></div>
+        <div class="dose"><div><small>Старт</small><b>5 секунд</b> на ногу</div><div><small>Цель</small><b>60 секунд</b> на ногу</div></div>
+        <ol>
+          <li>Встаньте прямо рядом со спинкой стула. Для начала можно держаться за неё.</li>
+          <li>Поднимите одно колено и удерживайте равновесие.</li>
+          <li>Опустите ногу и повторите на другой. Когда станет легко, привставайте на носок опорной ноги.</li>
+        </ol>
+        <div class="ex-foot"><button class="done" type="button" aria-pressed="false"><span class="bx" aria-hidden="true"></span>Сделано</button></div>
+      </div>
+    </article>
+
+    <article class="ex" data-ex="8">
+      <a class="vid" href="https://www.youtube.com/watch?v=VfA6Lb0WlRo" data-yt="VfA6Lb0WlRo" target="_blank" rel="noopener" aria-label="Смотреть видео: отжимания от стены">
+        <img src="img/video/otzhimaniya-ot-steny.jpg" width="800" height="450" alt="Женщина отжимается от стены, ладони на уровне плеч" loading="lazy" decoding="async">
+        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="who">NHS Ayrshire &amp; Arran</span>
+      </a>
+      <div class="ex-body">
+        <div class="ex-head"><span class="no">08</span><h3>Отжимания от стены</h3></div>
+        <div class="dose"><div><small>Старт</small><b>5 раз</b></div><div><small>Цель</small><b>3 × 15</b></div></div>
+        <ol>
+          <li>Встаньте лицом к стене или двери.</li>
+          <li>Поставьте ладони на стену на уровне плеч.</li>
+          <li>Плавно приблизьтесь к стене, сгибая руки, и вернитесь в исходное положение. Корпус держите ровным.</li>
+        </ol>
+        <p class="tip">Чтобы усложнить, отступите от стены подальше и привстаньте на носки.</p>
+        <div class="ex-foot"><button class="done" type="button" aria-pressed="false"><span class="bx" aria-hidden="true"></span>Сделано</button></div>
+      </div>
+    </article>
+
   </div>
   <div class="more">
-    <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11945228/" target="_blank" rel="noopener">Cochrane, 2025</a>
-    <a href="https://neura.edu.au/news-media/media-releases/some-back-pain-treatments-do-work-heres-what-they-are" target="_blank" rel="noopener">NeuRA: что работает</a>
-    <a href="https://www.nice.org.uk/guidance/ng59/chapter/Recommendations" target="_blank" rel="noopener">NICE NG59</a>
-    <a href="https://neura.edu.au/news-media/media-releases/latest-evidence-on-low-back-pain" target="_blank" rel="noopener">Обзор в JAMA, 2026</a>
+    <a href="https://www.nhsaaa.net/?p=6553" target="_blank" rel="noopener">NHS Ayrshire &amp; Arran: упражнения для поясницы</a>
+    <a href="https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/" target="_blank" rel="noopener">NHS: силовые 2 дня в неделю</a>
+  </div>
+</section>
+
+<section id="rastyazhka" class="b3" aria-labelledby="h-rast">
+  <div class="blk-head">
+    <div><h2 id="h-rast">Растяжка</h2><p class="sub">Тянитесь до лёгкого натяжения, без усилия. Начните с задержки на 5–10 секунд и постепенно доводите до 20–30 секунд, 2–3 раза.</p></div>
+    <span class="freq">после зарядки</span>
+  </div>
+  <div class="ex-grid">
+
+    <article class="ex" data-ex="9">
+      <a class="vid" href="https://www.youtube.com/watch?v=yjpkIurB0Tc" data-yt="yjpkIurB0Tc" target="_blank" rel="noopener" aria-label="Смотреть видео: колени к груди">
+        <img src="img/video/koleni-k-grudi.jpg" width="800" height="450" alt="Женщина лёжа на спине подтягивает колено к груди руками" loading="lazy" decoding="async">
+        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="who">Oxford University Hospitals</span>
+      </a>
+      <div class="ex-body">
+        <div class="ex-head"><span class="no">09</span><h3>Колени к груди</h3></div>
+        <ol>
+          <li>Лягте на спину, колени согнуты.</li>
+          <li>Подтяните к груди одно колено, затем второе и обхватите их руками.</li>
+          <li>Задержитесь, дышите свободно. Опускайте ноги по одной.</li>
+        </ol>
+        <div class="ex-foot"><button class="done" type="button" aria-pressed="false"><span class="bx" aria-hidden="true"></span>Сделано</button></div>
+      </div>
+    </article>
+
+    <article class="ex" data-ex="10">
+      <a class="vid" href="https://www.youtube.com/watch?v=j24tE6PmPE8" data-yt="j24tE6PmPE8" target="_blank" rel="noopener" aria-label="Смотреть видео: растяжка задней поверхности бедра">
+        <img src="img/video/zadnyaya-poverhnost-bedra.jpg" width="800" height="450" alt="Женщина лёжа на спине выпрямляет ногу вверх, придерживая бедро" loading="lazy" decoding="async">
+        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="who">Oxford University Hospitals</span>
+      </a>
+      <div class="ex-body">
+        <div class="ex-head"><span class="no">10</span><h3>Задняя поверхность бедра</h3></div>
+        <ol>
+          <li>Лягте на спину и согните ноги.</li>
+          <li>Обхватите одно бедро сзади руками или накиньте полотенце под колено.</li>
+          <li>Мягко выпрямляйте колено, пока не почувствуете растяжение сзади бедра. Ногу к груди не тяните. Затем смените ногу.</li>
+        </ol>
+        <div class="ex-foot"><button class="done" type="button" aria-pressed="false"><span class="bx" aria-hidden="true"></span>Сделано</button></div>
+      </div>
+    </article>
+
+    <article class="ex" data-ex="11">
+      <a class="vid" href="https://www.youtube.com/watch?v=GESNBhu5-qw" data-yt="GESNBhu5-qw" target="_blank" rel="noopener" aria-label="Смотреть видео: прогиб на локтях">
+        <img src="img/video/progib-na-loktyah.jpg" width="800" height="450" alt="Женщина лежит на животе, опираясь на предплечья" loading="lazy" decoding="async">
+        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="who">Oxford University Hospitals</span>
+      </a>
+      <div class="ex-body">
+        <div class="ex-head"><span class="no">11</span><h3>Прогиб на локтях</h3></div>
+        <ol>
+          <li>Лягте на живот, ладони у головы.</li>
+          <li>Приподнимитесь на предплечья. Таз остаётся на полу.</li>
+          <li>Задержитесь, дышите свободно и медленно опуститесь.</li>
+        </ol>
+        <div class="ex-foot"><button class="done" type="button" aria-pressed="false"><span class="bx" aria-hidden="true"></span>Сделано</button></div>
+      </div>
+    </article>
+
+    <article class="ex" data-ex="12">
+      <a class="vid" href="https://www.youtube.com/watch?v=8uv9OdI3JQE" data-yt="8uv9OdI3JQE" target="_blank" rel="noopener" aria-label="Смотреть видео: поза ребёнка">
+        <img src="img/video/poza-rebenka.jpg" width="800" height="450" alt="Женщина сидит на пятках и тянется руками вперёд по коврику" loading="lazy" decoding="async">
+        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="who">Oxford University Hospitals</span>
+      </a>
+      <div class="ex-body">
+        <div class="ex-head"><span class="no">12</span><h3>Поза ребёнка</h3></div>
+        <div class="dose"><div><small>Старт</small><b>10 секунд</b>, 2–3 раза</div><div><small>Цель</small><b>10 секунд</b>, 5 раз</div></div>
+        <ol>
+          <li>Встаньте на четвереньки.</li>
+          <li>Сядьте на пятки, тыльная сторона стоп лежит на полу.</li>
+          <li>Наклонитесь вперёд и вытяните руки как можно дальше, до растяжения в спине.</li>
+        </ol>
+        <div class="ex-foot"><a class="alt" href="https://www.youtube.com/watch?v=cHxJ3n4Sqoc" target="_blank" rel="noopener">Ещё видео: NHS Ayrshire</a><button class="done" type="button" aria-pressed="false"><span class="bx" aria-hidden="true"></span>Сделано</button></div>
+      </div>
+    </article>
+
+  </div>
+  <div class="more">
+    <a href="https://ouh.nhs.uk/optimise/information/videos.aspx" target="_blank" rel="noopener">Оксфорд: все видео растяжек</a>
+    <a href="https://www.southtees.nhs.uk/services/back-pain/backtracks/" target="_blank" rel="noopener">South Tees NHS: ещё 42 упражнения для спины</a>
   </div>
 </section>
 
 <section id="hodba" aria-labelledby="h-hodba">
-  <h2 id="h-hodba">Почему особенно важна ходьба</h2>
-  <p class="sub">В исследовании WalkBack (The Lancet, 2024) участвовал 701 взрослый, недавно восстановившийся после боли в пояснице. Половина получила программу ходьбы с физиотерапевтом, половина — нет. Ниже медиана: через сколько дней наступало обострение, ограничивающее обычные дела.</p>
+  <h2 id="h-hodba">Ходьба</h2>
+  <p class="sub">В исследовании WalkBack (The Lancet, 2024) участвовал 701 взрослый, недавно восстановившийся после боли в пояснице. Половина получила программу ходьбы с физиотерапевтом, половина — нет. Ниже медиана: через сколько дней возвращалась боль, мешающая обычным делам.</p>
   <div class="walk">
     <div class="wtile main">
       <div class="num">208<small>дней</small></div>
-      <p class="who">с программой ходьбы и физиотерапевтом</p>
+      <p class="w">с программой ходьбы</p>
       <div class="bar" aria-hidden="true"><i style="width:100%"></i></div>
     </div>
     <div class="wtile ctrl">
       <div class="num">112<small>дней</small></div>
-      <p class="who">без программы</p>
+      <p class="w">без программы</p>
       <div class="bar" aria-hidden="true"><i style="width:53.8%"></i></div>
     </div>
   </div>
   <div class="goal">
-    <b>Ориентир на полгода.</b> Темп и длительность прогулок подбирали с физиотерапевтом для каждого участника. Цель через 6 месяцев — ходить по 30 минут 5 раз в неделю. В <a href="#plan">плане ниже</a> старт — с 5–10 минут.
+    <b>Цель на полгода — 30 минут 5 раз в неделю.</b> Так была построена программа WalkBack: темп и длительность подбирали каждому участнику. NHS советует взрослым набирать не меньше 150 минут умеренной активности в неделю.
   </div>
   <div class="more">
     <a href="https://pubmed.ncbi.nlm.nih.gov/38908392/" target="_blank" rel="noopener">WalkBack: результаты</a>
@@ -385,108 +538,43 @@ footer a{color:var(--faint)}
   </div>
 </section>
 
-<section id="uprazhneniya" aria-labelledby="h-upr">
-  <h2 id="h-upr">Четыре упражнения дома</h2>
-  <p class="sub">Начните с одного. Дышите свободно, двигайтесь медленно и плавно, не терпите боль. Если пол неудобен, начните с ходьбы и вставания со стула.</p>
-
-  <div class="group-title"><h3>Подвижность</h3><span>в дни с упражнениями, по плану ниже</span></div>
-  <div class="ex-grid">
-    <article class="ex">
-      <div class="ex-head"><h4><span class="no">01</span>Колено к груди</h4><span class="reps">3 раза на ногу</span></div>
-      <img class="illu" src="img/koleno-k-grudi.png" width="1568" height="496" alt="Человек лежит на спине с согнутыми ногами, затем подтягивает одно колено к груди руками" decoding="async">
-      <ol>
-        <li>Лягте на спину, согните ноги, стопы на полу.</li>
-        <li>Подведите одно колено к груди, мягко придерживая его руками. Вторая стопа остаётся на полу.</li>
-        <li>Задержитесь на пару секунд, медленно верните стопу на пол и смените ногу.</li>
-      </ol>
-    </article>
-    <article class="ex has-sticker">
-      <img class="sticker" src="img/kotik-potyagushki.jpg" width="104" height="104" alt="Милый полосатый котик сладко потягивается на скамейке" decoding="async">
-      <div class="ex-head"><h4><span class="no">02</span>Кошка</h4><span class="reps">3–5 раз</span></div>
-      <img class="illu" src="img/koshka.png" width="1568" height="496" alt="Человек на четвереньках с ровной спиной, затем округляет спину вверх" decoding="async">
-      <ol>
-        <li>Встаньте на четвереньки: ладони под плечами, колени под тазом, взгляд вниз.</li>
-        <li>Округлите спину, опустив подбородок к груди.</li>
-        <li>Слегка прогнитесь и выровняйте спину.</li>
-      </ol>
-    </article>
-  </div>
-  <div class="more">
-    <a href="https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-back-pain/" target="_blank" rel="noopener">Видео NHS inform: Single knee hug и Cat camel</a>
-  </div>
-
-  <div class="group-title"><h3>Сила</h3><span>один подход дважды в неделю, с перерывом между занятиями</span></div>
-  <div class="ex-grid">
-    <article class="ex">
-      <div class="ex-head"><h4><span class="no">03</span>Ягодичный мостик</h4><span class="reps">5 раз</span></div>
-      <img class="illu" src="img/mostik.png" width="1568" height="496" alt="Человек лежит на спине с согнутыми ногами, затем поднимает таз" decoding="async">
-      <ol>
-        <li>Лягте на спину, колени согнуты, стопы на ширине таза, руки вдоль тела.</li>
-        <li>Прижмите поясницу к полу. Оттолкнитесь стопами и плавно поднимите таз без прогиба в пояснице.</li>
-        <li>Задержитесь на секунду и медленно опуститесь.</li>
-      </ol>
-    </article>
-    <article class="ex">
-      <div class="ex-head"><h4><span class="no">04</span>Вставание со стула</h4><span class="reps">5 раз</span></div>
-      <img class="illu" src="img/vstavanie-so-stula.png" width="1568" height="496" alt="Человек сидит на краю стула, наклонившись вперёд, затем стоит рядом со стулом" decoding="async">
-      <ol>
-        <li>Сядьте ближе к краю устойчивого стула без колёс. Стопы полностью на полу, на ширине таза.</li>
-        <li>Чуть наклонитесь вперёд, встаньте и выпрямитесь.</li>
-        <li>Плавно сядьте. Чем медленнее, тем лучше. Если нужно, помогите себе руками.</li>
-      </ol>
-    </article>
-  </div>
-  <div class="more">
-    <a href="https://youtu.be/NhisKl88VOA" target="_blank" rel="noopener">Видео Oxford: Bridging Level 1</a>
-    <a href="https://www.nhs.uk/live-well/exercise/strength-exercises/" target="_blank" rel="noopener">Фото NHS: Sit-to-stand</a>
-    <a href="https://www.cuh.nhs.uk/patient-information/back-mobility-exercises/" target="_blank" rel="noopener">Cambridge NHS: мостик</a>
-  </div>
-
-  <div class="scale">
-    <h3>Сколько боли допустимо во время упражнений</h3>
-    <div class="scale-bar" role="list">
-      <div class="seg good" role="listitem"><b>0–3 из 10</b>минимальная</div>
-      <div class="seg mid" role="listitem"><b>4–5</b>допустимая</div>
-      <div class="seg bad" role="listitem"><b>6–10</b>слишком сильная</div>
-    </div>
-    <p>Если боль выше 5, сделайте меньше повторов, двигайтесь медленнее и отдыхайте дольше. При новой или нарастающей боли остановитесь и обратитесь к врачу.</p>
-  </div>
-</section>
-
 <section id="plan" aria-labelledby="h-plan">
-  <h2 id="h-plan">План первой недели</h2>
-  <p class="sub">Пример для спокойного периода, когда боль стихла. Если вы уже регулярно ходите и тренируетесь без ухудшения, сохраняйте привычную нагрузку. Отмечайте сделанные дни: отметки сохранятся на этом устройстве.</p>
+  <h2 id="h-plan">План недели</h2>
+  <p class="sub">Пример: разминка каждый день, сила 2 раза, прогулка 5 раз. Отмечайте сделанные дни — отметки сохранятся на этом устройстве.</p>
   <div class="week" id="week">
-    <label class="day" data-day="1"><input type="checkbox"><span class="dn">Пн</span><span class="txt"><span class="kind">Ходьба + упражнения</span><span class="what">Прогулка 5–10 минут и упражнения 01–04</span></span><span class="tbadge">Сегодня</span><span class="box" aria-hidden="true"></span></label>
-    <label class="day" data-day="2"><input type="checkbox"><span class="dn">Вт</span><span class="txt"><span class="kind">Прогулка</span><span class="what">5–10 минут в удобном темпе</span></span><span class="tbadge">Сегодня</span><span class="box" aria-hidden="true"></span></label>
-    <label class="day rest" data-day="3"><input type="checkbox"><span class="dn">Ср</span><span class="txt"><span class="kind">Отдых</span><span class="what">Привычные дела и отдых по самочувствию</span></span><span class="tbadge">Сегодня</span><span class="box" aria-hidden="true"></span></label>
-    <label class="day" data-day="4"><input type="checkbox"><span class="dn">Чт</span><span class="txt"><span class="kind">Ходьба + упражнения</span><span class="what">Прогулка 5–10 минут и упражнения 01–04</span></span><span class="tbadge">Сегодня</span><span class="box" aria-hidden="true"></span></label>
-    <label class="day" data-day="5"><input type="checkbox"><span class="dn">Пт</span><span class="txt"><span class="kind">Прогулка</span><span class="what">5–10 минут в удобном темпе</span></span><span class="tbadge">Сегодня</span><span class="box" aria-hidden="true"></span></label>
-    <label class="day" data-day="6"><input type="checkbox"><span class="dn">Сб</span><span class="txt"><span class="kind">Прогулка</span><span class="what">5–10 минут в удобном темпе</span></span><span class="tbadge">Сегодня</span><span class="box" aria-hidden="true"></span></label>
-    <label class="day rest" data-day="0"><input type="checkbox"><span class="dn">Вс</span><span class="txt"><span class="kind">Отдых</span><span class="what">Привычные дела и отдых по самочувствию</span></span><span class="tbadge">Сегодня</span><span class="box" aria-hidden="true"></span></label>
+    <label class="day" data-day="1"><input type="checkbox"><span class="dn">Пн</span><span class="txt"><span class="tags"><span class="tag t1">Разминка</span><span class="tag t2">Сила</span><span class="tag t3">Растяжка</span><span class="tag t4">Прогулка</span></span><span class="what">Весь комплекс 01–12</span></span><span class="tbadge">Сегодня</span><span class="box" aria-hidden="true"></span></label>
+    <label class="day" data-day="2"><input type="checkbox"><span class="dn">Вт</span><span class="txt"><span class="tags"><span class="tag t1">Разминка</span><span class="tag t4">Прогулка</span></span><span class="what">Упражнения 01–04</span></span><span class="tbadge">Сегодня</span><span class="box" aria-hidden="true"></span></label>
+    <label class="day" data-day="3"><input type="checkbox"><span class="dn">Ср</span><span class="txt"><span class="tags"><span class="tag t1">Разминка</span><span class="tag t3">Растяжка</span></span><span class="what">Упражнения 01–04 и 09–12</span></span><span class="tbadge">Сегодня</span><span class="box" aria-hidden="true"></span></label>
+    <label class="day" data-day="4"><input type="checkbox"><span class="dn">Чт</span><span class="txt"><span class="tags"><span class="tag t1">Разминка</span><span class="tag t2">Сила</span><span class="tag t3">Растяжка</span><span class="tag t4">Прогулка</span></span><span class="what">Весь комплекс 01–12</span></span><span class="tbadge">Сегодня</span><span class="box" aria-hidden="true"></span></label>
+    <label class="day" data-day="5"><input type="checkbox"><span class="dn">Пт</span><span class="txt"><span class="tags"><span class="tag t1">Разминка</span><span class="tag t4">Прогулка</span></span><span class="what">Упражнения 01–04</span></span><span class="tbadge">Сегодня</span><span class="box" aria-hidden="true"></span></label>
+    <label class="day" data-day="6"><input type="checkbox"><span class="dn">Сб</span><span class="txt"><span class="tags"><span class="tag t1">Разминка</span><span class="tag t4">Прогулка</span></span><span class="what">Прогулка подольше</span></span><span class="tbadge">Сегодня</span><span class="box" aria-hidden="true"></span></label>
+    <label class="day" data-day="0"><input type="checkbox"><span class="dn">Вс</span><span class="txt"><span class="tags"><span class="tag t1">Разминка</span></span><span class="what">Остальное — отдых</span></span><span class="tbadge">Сегодня</span><span class="box" aria-hidden="true"></span></label>
   </div>
   <div class="week-foot">
     <span class="progress" id="progress" aria-live="polite"></span>
     <button class="linkbtn" id="reset" type="button">Начать неделю заново</button>
   </div>
 
-  <div class="group-title"><h3>Как прибавлять нагрузку</h3></div>
   <ol class="steps">
-    <li>
-      <h3>Оцените состояние утром</h3>
-      <p>Лёгкая мышечная усталость допустима, но на следующее утро боль в пояснице не должна стать сильнее. Если стало хуже, сократите прогулку или число повторов.</p>
-    </li>
-    <li>
-      <h3>Меняйте что-то одно</h3>
-      <p>Если несколько занятий прошли легко, добавьте к прогулке 2–5 минут или 1–2 повтора к одному упражнению. Если боль усиливается, остановитесь.</p>
-    </li>
-    <li>
-      <h3>Следите за главным</h3>
-      <p>Отмечайте, стало ли легче ходить, вставать и заниматься делами.</p>
-    </li>
+    <li><h3>Прибавляйте понемногу</h3><p>Добавляйте по 1–2 повтора каждые несколько дней, пока не дойдёте до цели в карточке. Меняйте что-то одно: либо повторы, либо время прогулки.</p></li>
+    <li><h3>Дайте время</h3><p>Физиотерапевты NHS Ayrshire &amp; Arran предупреждают: чтобы заметить улучшение, может понадобиться около 12 недель.</p></li>
+    <li><h3>Следите за главным</h3><p>Отмечайте, стало ли легче ходить, вставать и заниматься делами.</p></li>
   </ol>
-  <div class="more">
-    <a href="https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-back-pain/" target="_blank" rel="noopener">NHS inform: сколько и как часто</a>
+</section>
+
+<section id="pochemu" aria-labelledby="h-poch">
+  <h2 id="h-poch">Почему это работает</h2>
+  <div class="facts">
+    <div class="fact">
+      <div class="big">≈ −45 %</div>
+      <p>Метаанализ 21 исследования с участием 30&nbsp;850 человек: <b>упражнения вместе с объяснением, как беречь спину,</b> снижали риск нового эпизода боли в пояснице почти вдвое. Пояса для спины, стельки и одни лекции без упражнений не помогли.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/26752509/" target="_blank" rel="noopener">Steffens и др., JAMA Internal Medicine, 2016</a>
+    </div>
+    <div class="fact">
+      <div class="big">644</div>
+      <p>исследования свёл обзор Cochrane 2025 года. Вывод: при затяжной боли в пояснице <b>упражнения уменьшают боль и немного облегчают повседневные дела.</b></p>
+      <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11945228/" target="_blank" rel="noopener">Cochrane, 2025</a>
+    </div>
   </div>
 </section>
 
@@ -494,35 +582,73 @@ footer a{color:var(--faint)}
 
 <footer>
   <div class="wrap">
-    <p>Факты сверены с источниками под каждым разделом 31.12.2026. Комплекс и число повторов — пример на основе рекомендаций NHS, он не заменяет консультацию врача.</p>
-    <p>Иллюстрации упражнений — из исходной PDF-памятки. Фото котика: kouyuzu, <a href="https://commons.wikimedia.org/wiki/File:Cat_stretching_2013-09-15.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, лицензия CC BY 2.0, кадрировано.</p>
+    <p>Упражнения и дозировки — из материалов NHS inform, NHS Ayrshire &amp; Arran, Oxford University Hospitals и NHS (сверено 31.12.2026). После операции или травмы позвоночника согласуйте комплекс с врачом.</p>
+    <p>Видео и кадры: NHS Ayrshire &amp; Arran, Oxford University Hospitals, NHS inform (YouTube). Схема «Кошка» — из исходной PDF-памятки. Фото котика: kouyuzu, <a href="https://commons.wikimedia.org/wiki/File:Cat_stretching_2013-09-15.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, CC BY 2.0, кадрировано.</p>
   </div>
 </footer>
 
 <script>
 (function(){
+  function get(k,d){try{return JSON.parse(localStorage.getItem(k)||'null')||d}catch(e){return d}}
+  function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+
+  /* видео прямо в карточке */
+  document.querySelectorAll('.vid[data-yt]').forEach(function(a){
+    a.addEventListener('click',function(e){
+      if(e.metaKey||e.ctrlKey||e.shiftKey) return;
+      e.preventDefault();
+      var f=document.createElement('iframe');
+      f.src='https://www.youtube-nocookie.com/embed/'+a.getAttribute('data-yt')+'?autoplay=1&rel=0&playsinline=1';
+      f.title=a.getAttribute('aria-label')||'Видео';
+      f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.setAttribute('allowfullscreen','');
+      a.innerHTML=''; a.appendChild(f); a.removeAttribute('href'); a.style.cursor='default';
+    });
+  });
+
+  /* «Сделано» за сегодня */
+  var d=new Date(), today=d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();
+  var st=get('poyasnitsa-today',{});
+  if(st.date!==today) st={date:today,done:{}};
+  var cards=[].slice.call(document.querySelectorAll('.ex[data-ex]'));
+  var countEl=document.getElementById('todayCount');
+  function renderToday(){
+    var n=0;
+    cards.forEach(function(c){
+      var on=!!st.done[c.getAttribute('data-ex')]; if(on) n++;
+      c.classList.toggle('is-done',on);
+      c.querySelector('.done').setAttribute('aria-pressed',on?'true':'false');
+    });
+    countEl.textContent='Сегодня: '+n+' из '+cards.length;
+  }
+  cards.forEach(function(c){
+    c.querySelector('.done').addEventListener('click',function(){
+      var id=c.getAttribute('data-ex'); st.done[id]=!st.done[id]; save('poyasnitsa-today',st); renderToday();
+    });
+  });
+  renderToday();
+
+  /* план недели */
   var KEY='poyasnitsa-week';
   var days=[].slice.call(document.querySelectorAll('#week .day'));
   var progress=document.getElementById('progress');
-  function get(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){return {}}}
-  function save(v){try{localStorage.setItem(KEY,JSON.stringify(v))}catch(e){}}
-  var done=get();
-  var today=new Date().getDay();
+  var done=get(KEY,{});
+  var wd=d.getDay();
   function render(){
     var n=0;
-    days.forEach(function(d){
-      var id=d.getAttribute('data-day'); var cb=d.querySelector('input');
-      cb.checked=!!done[id]; d.classList.toggle('done',!!done[id]); if(done[id]) n++;
+    days.forEach(function(x){
+      var id=x.getAttribute('data-day'); var cb=x.querySelector('input');
+      cb.checked=!!done[id]; x.classList.toggle('done',!!done[id]); if(done[id]) n++;
     });
     progress.textContent='Отмечено дней: '+n+' из 7';
   }
-  days.forEach(function(d){
-    var id=d.getAttribute('data-day'); var cb=d.querySelector('input');
-    if(+id===today) d.classList.add('is-today');
-    cb.setAttribute('aria-label',d.querySelector('.dn').textContent+': '+d.querySelector('.what').textContent);
-    cb.addEventListener('change',function(){done[id]=cb.checked; save(done); render();});
+  days.forEach(function(x){
+    var id=x.getAttribute('data-day'); var cb=x.querySelector('input');
+    if(+id===wd) x.classList.add('is-today');
+    cb.setAttribute('aria-label',x.querySelector('.dn').textContent+': '+x.querySelector('.what').textContent);
+    cb.addEventListener('change',function(){done[id]=cb.checked; save(KEY,done); render();});
   });
-  document.getElementById('reset').addEventListener('click',function(){done={}; save(done); render();});
+  document.getElementById('reset').addEventListener('click',function(){done={}; save(KEY,done); render();});
   render();
 })();
 </script>
@@ -532,26 +658,28 @@ footer a{color:var(--faint)}
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const { animate } = await import("https://cdn.jsdelivr.net/npm/motion@11/+esm");
     const spring = { type: "spring", stiffness: 420, damping: 26 };
-    document.querySelectorAll('.chip, .hcard, .wtile, .ex, .phase').forEach(el => {
+    document.querySelectorAll('.chip, .rt, .ex, .wtile, .fact').forEach(el => {
       const lift = el.classList.contains('chip') ? -2 : -3;
       el.addEventListener('pointerenter', () => animate(el, { y: lift }, spring));
-      el.addEventListener('pointerleave', () => animate(el, { y: 0, scale: 1 }, spring));
-      if (el.classList.contains('chip')) {
-        el.addEventListener('pointerdown', () => animate(el, { scale: 0.97 }, spring));
-        el.addEventListener('pointerup', () => animate(el, { scale: 1 }, spring));
-      }
+      el.addEventListener('pointerleave', () => animate(el, { y: 0 }, spring));
     });
-    document.querySelectorAll('#week .day').forEach(d => {
-      d.addEventListener('pointerdown', () => animate(d, { scale: 0.97 }, spring));
-      d.addEventListener('pointerup', () => animate(d, { scale: 1 }, spring));
-      d.addEventListener('pointerleave', () => animate(d, { scale: 1 }, spring));
-      const cb = d.querySelector('input');
-      cb.addEventListener('change', () => { if (cb.checked) animate(d.querySelector('.box'), { scale: [1, 1.2, 1] }, { duration: 0.35 }); });
+    document.querySelectorAll('.done, .chip, .rt').forEach(el => {
+      el.addEventListener('pointerdown', () => animate(el, { scale: 0.96 }, spring));
+      el.addEventListener('pointerup', () => animate(el, { scale: 1 }, spring));
+      el.addEventListener('pointerleave', () => animate(el, { scale: 1 }, spring));
+    });
+    document.querySelectorAll('.done').forEach(b => {
+      b.addEventListener('click', () => { if (b.getAttribute('aria-pressed') === 'true') animate(b.querySelector('.bx'), { scale: [1, 1.3, 1] }, { duration: 0.35 }); });
+    });
+    document.querySelectorAll('#week .day').forEach(x => {
+      x.addEventListener('pointerdown', () => animate(x, { scale: 0.97 }, spring));
+      x.addEventListener('pointerup', () => animate(x, { scale: 1 }, spring));
+      x.addEventListener('pointerleave', () => animate(x, { scale: 1 }, spring));
     });
     const st = document.querySelector('.sticker');
     if (st) {
-      st.addEventListener('pointerenter', () => animate(st, { rotate: [-7, 6, -10, -7], scale: [1, 1.07, 1] }, { duration: 0.7 }));
-      st.addEventListener('pointerdown', () => animate(st, { rotate: [-7, -16, 8, -7] }, { duration: 0.5 }));
+      st.addEventListener('pointerenter', () => animate(st, { rotate: [7, -6, 10, 7], scale: [1, 1.07, 1] }, { duration: 0.7 }));
+      st.addEventListener('pointerdown', () => animate(st, { rotate: [7, -14, 12, 7] }, { duration: 0.5 }));
     }
   } catch (e) { /* анимации необязательны */ }
 })();
